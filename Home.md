@@ -2,6 +2,6 @@
 
 ### Where To?
 * [[Installation|Installation]]
-* [[How-To|How to Use]]
+* [[How-To|How To Use]]
 * [[Use Cases]]
 * [[Utilize the Framework|The Framework]]
