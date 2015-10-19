@@ -3,5 +3,5 @@
 ### Where To?
 * [[Installation|Installation]]
 * [[How-To|How To Use]]
-* [[Use Cases]]
+* [[Use Case]]
 * [[Utilize the Framework|The Framework]]
