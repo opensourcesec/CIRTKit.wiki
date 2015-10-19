@@ -1,1 +1,1 @@
-&copy; Bob "Byt3smith" Argenbright 2015
+&copy; Bob "byt3smith" Argenbright 2015
