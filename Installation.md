@@ -16,9 +16,7 @@ Setup your Postgres database and edit the lines at the top of the database.py wi
     DB_PASSWD = '<password>'
 
 ### Install Dependencies
-You can install decencies with pip (Python packaging system) using the provided requirements.txt file
-    pip install -r requirements.txt
-yo
+You can install decencies with pip (Python packaging system) using the provided requirements.txt file "pip install -r requirements.txt"
 
 ### Execute
     python cirtkity.py
