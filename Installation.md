@@ -18,6 +18,7 @@ Setup your Postgres database and edit the lines at the top of the database.py wi
 ### Install Dependencies
 You can install decencies with pip (Python packaging system) using the provided requirements.txt file
     pip install -r requirements.txt
+yo
 
 ### Execute
     python cirtkity.py
