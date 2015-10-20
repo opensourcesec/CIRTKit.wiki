@@ -1,5 +1,5 @@
 # Welcome to the CIRTKit wiki!
 
 * [[Installation|Installation]]
-* [[How To Use CIRTKit|How To Use]]
+* [[About CIRTKit|About]]
 * [[Extend the Framework|The Framework]]
