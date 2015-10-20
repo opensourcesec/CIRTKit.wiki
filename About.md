@@ -1,4 +1,4 @@
-# How To
+# About CIRTKit
 ### Overview
 CIRTKit is not just a collection of tools, but also a framework to aid in the ongoing unification of Incident Response and Forensics investigation processes.
 ### Investigations
