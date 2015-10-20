@@ -1,6 +1,6 @@
 # Installation
 ### Database Setup
-```lib/core/database.py```
+    lib/core/database.py
 
 CIRTKit requires a database to store malware artifacts and investigation data. Currently, CIRTKit is equipped to use SQLite and Postgres SQL databases. If you need to have multiple analysts collaborate on investigations, then you need to setup CIRTKit to use Postgres, otherwise if you want to store information locally, you can use SQLite.
 
@@ -11,7 +11,6 @@ For SQLite, you can simply run CIRTKit, and it will create and connect to a loca
 * Postgres
 
 Setup your Postgres database and edit the lines at the top of the database.py
-```
-DB_USER = '<username>'
-DB_PASSWD = '<password>'
-```
+
+    DB_USER = '<username>'
+    DB_PASSWD = '<password>'
