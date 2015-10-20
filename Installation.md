@@ -19,3 +19,7 @@ Setup your Postgres database and edit the lines at the top of the database.py wi
 You can install decencies with pip (Python packaging system) using the provided requirements.txt file
     pip install -r requirements.txt
 
+### Execute
+    python cirtkity.py
+
+You can also specify the '-i' flag and specify a specific investigation. If it does not exist, CIRTKit will create a new investigation
