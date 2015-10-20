@@ -1,6 +1,6 @@
 # Welcome to the CIRTKit wiki!
 
-### Where To?
+### Helpful Information
 * [[Installation|Installation]]
 * [[How-To|How To Use]]
 * [[Utilize the Framework|The Framework]]
