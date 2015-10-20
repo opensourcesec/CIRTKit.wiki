@@ -12,6 +12,5 @@ For SQLite, you can simply run CIRTKit, and it will create and connect to a loca
 
 Setup your Postgres database and edit the lines at the top of the database.py with the credentials for the database you just configured.
 
-    DB_NAME = '<DB>'
     DB_USER = '<username>'
     DB_PASSWD = '<password>'
