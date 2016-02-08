@@ -1,4 +1,4 @@
-# CIRTKit Wiki
+# CIRTKit
 
 * [[Installation|Installation]]
 * [[About CIRTKit|About]]
